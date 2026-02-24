@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.local
+.env.production
+.env*.local
+
+# Build output
+.next/
+out/
+dist/
+build/
+.vercel/
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Testing
+coverage/
+.pytest_cache/
+
+# Supabase local
+supabase/.temp/
+
+# Python ML models (large binaries — track with Git LFS or download at build)
+*.pkl
+*.joblib
+*.h5
+
+# Temp files
+*.tmp
+*.bak
